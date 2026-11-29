@@ -1,0 +1,18 @@
+table A    table B
+1          1
+1          1
+1          2
+2          2
+3         4
+5         8
+6
+
+number of rows in inner join : 8
+number of rows in left join : inner join + remaining records from left table which is not present in right table=11
+number of rows in right join: inner join + remaining records from left table which is not present in right table=10
+full join = inner join
++ remaining records from left table which is not present in right table
++ remaining records from left table which is not present in right table
+cross join : cartesian product
+natural join : if two column is same in two table then it acts as inner join
+                if two column is not same then it work as cross join
