@@ -12,7 +12,7 @@ number of rows in left join : inner join + remaining records from left table whi
 number of rows in right join: inner join + remaining records from left table which is not present in right table=10
 full join = inner join
 + remaining records from left table which is not present in right table
-+ remaining records from left table which is not present in right table
-cross join : cartesian product
++ remaining records from left table which is not present in right table=13
+cross join : cartesian product=42
 natural join : if two column is same in two table then it acts as inner join
                 if two column is not same then it work as cross join
