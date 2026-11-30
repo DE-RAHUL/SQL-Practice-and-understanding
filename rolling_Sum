@@ -1,0 +1,27 @@
+Sum --will some all the data in column and gives result 
+OVER() allows a window function to perform calculations across a set of rows while preserving individual rows in the output.
+sum() over()---it will sum whole column and give result in each row ,so indiviual row is preseved
+sum() over(order by id)---> ORDER BY id establishes the order in which rows are considered. The window frame 
+determines which rows participate in the calculation for each current row.
+when id is same, then window function take both rows at perform the calucation instead of picking one record 
+example 
+id value sum
+1  200   200
+2  300   1000
+2   500   1000
+to avoid this bhehaviour use 
+ROWS BETWEEN UNBOUNDED PRECEDING AND CURRENT ROW: It "Process each physical row individually, 
+even if multiple rows have the same ORDER BY value."
+so below will become
+id value sum
+1  200   200
+2  300   500
+2   500   1000
+
+
+3. Understand PRECEDING and FOLLOWING
+PRECEDING = Rows before the current row.
+FOLLOWING = Rows after the current row.
+CURRENT ROW = The current row itself.
+UNBOUNDED PRECEDING = Start from the first row.
+UNBOUNDED FOLLOWING = Go until the last row.
