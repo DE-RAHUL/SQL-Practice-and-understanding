@@ -25,3 +25,13 @@ FOLLOWING = Rows after the current row.
 CURRENT ROW = The current row itself.
 UNBOUNDED PRECEDING = Start from the first row.
 UNBOUNDED FOLLOWING = Go until the last row.
+
+
+4)  how to select top value in partition 
+use first_value(column_name) to select first value in each partition
+
+5) how to select only first value 
+fetch first rows only ---oracle
+limit 1---snowfalke
+
+
