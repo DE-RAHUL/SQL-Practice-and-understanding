@@ -1,0 +1,15 @@
+
+1) how to you can compare one row data to previous row data, example to find out makrs which has increase over a period of 
+  time for student 
+
+ answer lead and lag function
+
+with temp as(
+select lead(marks) over(order by test_id) as ld, 
+lag(marks) over(order by test_id) as lg,
+t.* from student_tests t)
+select * from (
+select case when lg<marks then 1 else 0 end as flg, t.* from temp t)
+where flg=1 or lg is null;
+
+  
