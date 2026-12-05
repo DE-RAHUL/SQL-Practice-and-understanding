@@ -13,3 +13,29 @@ select case when lg<marks then 1 else 0 end as flg, t.* from temp t)
 where flg=1 or lg is null;
 
   
+2) how you can use recursive cte to solve question like who is whos manager.
+
+1) we need to indentify the number of heiarchy , means how many hierachy under top leader.
+   example 
+         rahul 
+arjun    anush    vamsi
+so there are 3 hierachy first which is immedidate to rahul
+
+2) consider this as employee and search in table to identify these person is manager to whom?
+3) while identifying just remeber each time increase the level+1
+
+Rest you will able to solve
+
+
+
+
+
+
+
+
+
+
+
+
+
+
